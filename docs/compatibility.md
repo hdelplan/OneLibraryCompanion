@@ -1,12 +1,19 @@
-# Compatibility and operating limits
+# Will OLC work with my setup?
 
-## Main limitation: paused non-master waveform coupling
+OLC shows two decks over Pro DJ Link. For track loading, set the players to **1** and **2**. Check the model printed on the player before relying on USB tracking or Beat Jump. The original CDJ-2000nexus and the CDJ-2000NXS2 are different models.
 
-When a player is paused and is not the tempo master, OLC cannot reliably couple its scrolling waveform to fine jog-wheel movements or scratching. The available position data can remain unchanged within a beat, leaving only a coarse beat-position estimate. Small movements and changes of direction may therefore be missing from the display, or appear as steps.
+| What you want to do | What you need |
+| --- | --- |
+| Follow the mix | Two linked players and a Mac or Raspberry Pi on the same network. Waveforms, phrases and cues depend on the rekordbox export. |
+| Follow the jog wheel on either deck | CDJ-2000nexus firmware 1.30 or 1.44, with a USB cable per player alongside Pro DJ Link. |
+| Use Beat Jump | Tested on Raspberry Pi with CDJ-2000nexus firmware 1.44. Read the [preview notes](release-notes.md) before using it live. |
+| Share a drive from the computer | A OneLibrary export. Leave player number 4 free. On Mac, install Local USB Support. |
 
-Do not rely on OLC’s waveform for precise cue positioning in this state; use the player’s own display and audio. This limitation concerns visual tracking, not the player’s ability to cue or play audio. Smoother tracking during normal playback or on the master player does not imply the same precision on a paused non-master player. Changing the jog-smoothing setting cannot restore position data that is unavailable.
+USB tracking and Beat Jump still need physical player testing on Mac.
 
-**Practical workaround:** temporarily make the paused player the tempo master while cueing. This can improve waveform coupling during fine jog movements. Make the change on the physical CDJ, then restore the intended master when cueing is complete. The paused non-master limitation still applies after the player relinquishes master; OLC does not switch master automatically.
+## Cueing on a paused deck
+
+Without USB tracking, the waveform can move in steps or miss a small jog adjustment when the paused deck isn’t tempo master. Use the CDJ display and your headphones to set the cue. Temporarily making that deck tempo master can help. Switch back when you’re ready to mix.
 
 ## Platforms
 

@@ -1,6 +1,6 @@
-# CDJ configuration management
+# Bring your CDJ settings to the booth
 
-Open **MENU → CDJ configurations → Manage profiles & automatic application** in the normal OLC application. Profiles are saved on the OLC host and shared by browsers using that host.
+Save your preferred jog mode, tempo range, Auto Cue and display settings as a profile. Open **MENU → CDJ configurations** to manage profiles on the Mac or Pi. Every screen connected to it shares those profiles. Sending settings to a player is limited to the original CDJ-2000nexus.
 
 ## Capture and edit
 
@@ -14,7 +14,7 @@ The editor covers 17 core settings for the original **CDJ-2000nexus**: LCD brigh
 
 Use **New profile**, **Duplicate**, and **Delete profile** to manage profiles. Export/import OLC profile JSON to transfer a profile between hosts. Exported profiles include the original imported file for preservation; editing changes the settings block used for remote push. OLC does not write edited profiles back to the USB.
 
-## Push
+## Apply a profile to a stopped deck
 
 Select a saved profile and press its **Push … to CDJ …** button beside a connected compatible player. The host rechecks player identity, address, profile revision, fresh status and stopped state immediately before sending. Track loads and diagnostics can block a push. Playing, stale, disconnected and unvalidated models cannot receive a configuration through this module.
 

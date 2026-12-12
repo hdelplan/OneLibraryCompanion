@@ -1,6 +1,6 @@
 # Keep and reuse your set lists
 
-OLC records a tracklist while you perform. Saved sets stay on the Mac/Pi and can be edited, shared or used as playlists without changing your USB library.
+OLC remembers what each deck played. After the gig, trim the soundcheck, add the venue and send the tracklist to the promoter. You can also use it as a playlist next time. Your saved sets stay on the Mac or Pi and your USB library stays unchanged.
 
 ## Automatic capture
 

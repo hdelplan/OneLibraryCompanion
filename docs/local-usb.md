@@ -5,7 +5,7 @@ Connect a OneLibrary USB to your Mac or Raspberry Pi, browse it in OLC and load 
 ## Set up once
 
 - **Mac:** choose **OneLibraryCompanion → Local USB Support… → Open Installer**, approve the macOS installation, then quit and reopen OLC. Repeat after updating OLC.
-- **Raspberry Pi:** install both OLC desktop packages and make sure the USB is mounted and readable.
+- **Raspberry Pi:** install the host package and, for a desktop screen, the desktop package and make sure the USB is mounted and readable.
 - In MENU, select the CDJ network interface or **Automatic discovery** for physical players **1** and **2**. **Manual IP connections** remains available. Both players must be on the same local network. Leave player number **4** free for OLC; local serving refuses to start if that number is occupied.
 
 [Installation help](distribution.md).
@@ -13,8 +13,8 @@ Connect a OneLibrary USB to your Mac or Raspberry Pi, browse it in OLC and load 
 ## Browse and load
 
 1. Attach your exported OneLibrary USB to the computer running OLC. Keep its exported folders intact.
-2. Select the USB in BROWSE. If it is missing, check **MENU → Local USB** for an explanation.
-3. Find a track, stop the destination player and press **CDJ1** or **CDJ2**.
+2. Select the USB in BROWSE. If it is missing, check **MENU → USB / CDJ status** for an explanation.
+3. Find a track, stop the destination player and press **CDJ1** or **CDJ2**. On extra-wide screens, use **LOAD1** or **LOAD2**.
 4. If the CDJ has not found the source, press **LINK** and look for your USB's name. Follow OLC's loading message and check the player's selection before trying again.
 5. Keep OLC running, the computer awake and the USB attached throughout playback.
 

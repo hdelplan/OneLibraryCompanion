@@ -1,24 +1,30 @@
 # Install and connect OLC
 
-Download from [OLC Releases](https://github.com/hdelplan/OneLibraryCompanion/releases).
+> **0.6.0 documentation preview** · The [current downloads](https://github.com/hdelplan/OneLibraryCompanion/releases) are still 0.5.0. This branch previews the new guides and screenshots only.
+
+[Download OLC](https://github.com/hdelplan/OneLibraryCompanion/releases) for the computer you’ll connect to the CDJs. For a second screen, all you need is a browser on the same DJ network.
+
+Use [Mac](#mac) for a laptop in the booth, [Raspberry Pi Desktop](#raspberry-pi-desktop) for a dedicated screen or [Raspberry Pi headless](#raspberry-pi-headless) if you’ll use a tablet as the display.
 
 ## Mac
 
 Requires **macOS 13 or later**.
 
-1. Download **macos-arm64.dmg** for Apple Silicon or **macos-x86_64.dmg** for Intel.
+1. In **Apple menu → About This Mac**, check the chip. For an Apple M-series chip, download the file ending in **macos-arm64.dmg**. For an Intel processor, choose **macos-x86_64.dmg**. The release page lists the features included in that version.
 2. Open the DMG and drag OneLibraryCompanion to Applications.
 3. Open the app. If macOS blocks it, dismiss the warning and use **System Settings → Privacy & Security → Open Anyway** for the package you downloaded. OLC is not notarized by Apple.
 4. For music on a USB attached to the Mac, choose **OneLibraryCompanion → Local USB Support… → Open Installer**. Approve installation, then quit and reopen OLC. Repeat this step after updating OLC.
+
+To use the Mac as the host, quit OLC on any other computer serving the same decks first. Stop playback before quitting a host that supplies the music. To use the Mac as a second screen instead, open the address shown in the running host’s MENU in Safari.
 
 Closing the window keeps OLC running. **Quit OLC** stops it. **Open at Login** is available in the application menu.
 
 ## Raspberry Pi Desktop
 
-Use a **Pi 4 or 5 with Raspberry Pi OS Bookworm or later, 64-bit**. Download both ARM64 `.deb` packages from the same release into one folder. For version 0.5.0, run this command in that folder:
+Use a **Pi 4 or 5 with Raspberry Pi OS Bookworm or later, 64-bit**. Download both ARM64 `.deb` packages from the same release into one folder. For version 0.6.0, run this command in that folder:
 
 ```sh
-sudo apt install ./onelibrarycompanion-host_0.5.0_arm64.deb ./onelibrarycompanion_0.5.0_arm64.deb
+sudo apt install ./onelibrarycompanion-host_0.6.0_arm64.deb ./onelibrarycompanion_0.6.0_arm64.deb
 ```
 
 Open OneLibraryCompanion from the applications menu. It has its own desktop window, with full-screen and login-startup options. A compatible touchscreen is supported; use the system's on-screen keyboard for typing. Mount the music USB through the operating system before selecting it in OLC.
@@ -43,7 +49,7 @@ To use a Pi without a monitor or a logged-in user, use 64-bit Raspberry Pi OS Li
 Log in once over SSH as the ordinary Pi account that will run OLC. Quit any running OLC desktop app and disable its login-startup option before switching to the service. Download the host `.deb` from the release, then run the following in its folder (replace the version in the filename with your downloaded version):
 
 ```sh
-sudo apt install ./onelibrarycompanion-host_0.5.0_arm64.deb
+sudo apt install ./onelibrarycompanion-host_0.6.0_arm64.deb
 sudo loginctl enable-linger "$(id -un)"
 systemctl --user enable --now olc-host.service
 loginctl show-user "$(id -un)" --property=Linger
@@ -108,7 +114,7 @@ If this account no longer needs any user services running without login, also ru
 ## Startup problems
 
 - **Players missing:** check the selected adapter, network connection, firewall and VPN routing.
-- **Local USB missing or unable to load:** open MENU → Local USB and follow its message. On Mac, confirm Local USB Support was installed for this OLC version.
+- **Local USB missing or unable to load:** open MENU → USB / CDJ status and follow its message. On Mac, confirm Local USB Support was installed for this OLC version.
 - **OLC cannot start:** follow the startup message. Another service may already be using its port.
 
 [Local USB help](local-usb.md) · [Compatibility and known limits](compatibility.md).

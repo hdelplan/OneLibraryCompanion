@@ -1,10 +1,14 @@
 # Make OLC suit your setup
 
-Open MENU to connect your players and adjust the display and library filters.
+Start with **MENU → Display** to fit both decks on your screen. Then choose which details you want beside each waveform and which filters you use most in BROWSE.
 
 ## Navigation
 
 Click **CDJ STATUS / BROWSE** to switch between the two screens. From MENU or SET HISTORY, it returns to your last performance screen. BROWSE keeps your previous list position when you return.
+
+Swipe vertically to scroll track lists, settings, sidebars and other scrollable panels. A quick swipe continues with inertia; touch the moving panel to stop it. Taps still activate controls, and holding a track title opens preview.
+
+On a Pi display with the app chooser installed, **Exit OLC** appears beside **Restore defaults** in MENU. Confirm to close OLC and return to the chooser. Cancel keeps OLC open. Exit is blocked while the chooser cannot confirm that loaded players are stopped.
 
 ## CDJ connections
 
@@ -20,7 +24,7 @@ When running the packaged Pi/Linux user service, MENU offers **Restart OLC** and
 
 ## Display
 
-**Screen resolution** defaults to Automatic, which follows the available window or fullscreen space. Presets include 1280 × 800, 1920 × 720, 1920 × 1080, 1280 × 720 and 1024 × 768. Presets keep their aspect ratio and scale to fit. Wider proportions provide wider waveforms and library rows.
+**Screen resolution** defaults to Automatic, which follows the available window or fullscreen space. Presets include 1280 × 800, 1920 × 720, 1920 × 1080, 1280 × 720 and 1024 × 768. Presets keep their aspect ratio and scale to fit. Wider proportions provide wider waveforms and library rows. Tablet-size screens retain the standard layout and compact controls; extra-wide screens use larger type, a wider library sidebar and LOAD1 / LOAD2 buttons. Display choices are saved per browser, so a Pi display and another device connected to the same host can use different layouts.
 
 Extra-wide screens (aspect ratio at least 2.3:1, including 1920 × 720) default to **Side by side**, with CDJ 1 on the left and CDJ 2 on the right. Choose **Stacked** to retain vertically stacked waveforms. **Waveform comparison** selects a CDJ-3000-style beat phase meter or the other player’s compact reference waveform above each main waveform. Tap either comparison header to switch modes. The meter uses orange and cyan-blue horizontal rails, white beat ticks and red downbeats. Comparisons show unavailable when either live deck lacks fresh, reliable playback timing or is being moved manually. Compact reference waveforms have no phrase strip; the regular whole-track overview and phrase display remain below the track details.
 
@@ -52,9 +56,9 @@ Choose **Automatic**, **WAV 16-bit**, **WAV 24-bit**, **AIFF 16-bit** or **AIFF 
 
 OLC shows conversion progress and offers cancellation during preparation. CDJ STATUS identifies the converted output once loaded. No separate audio software is required. [Local USB and conversion limits](local-usb.md).
 
-## Local USB panel
+## Check a connected drive
 
-Open **Local USB** in MENU to check attached libraries, connected players and any loading messages directly in the panel. Select the library itself in BROWSE.
+Open **MENU → USB / CDJ status** to check attached libraries, connected players and any loading messages directly in the panel. Select the library itself in BROWSE.
 
 ## Preference storage
 
@@ -86,3 +90,7 @@ works independently of the optional one-minute browser Bug report. It does not
 capture browser network failures, packet payloads or CDJ errors that the player
 does not expose through its status, and it cannot establish that a UDP reply
 reached a player. It sends no retries and does not reconnect or restart players.
+
+## USB tracking
+
+On Mac and Raspberry Pi, USB tracking automatically follows the play position and loop boundaries of connected CDJ-2000nexus players running firmware 1.30 or 1.44, whether or not they are master. Connect each player to the host via USB and Pro DJ Link. The USB tracking panel provides pause/resume and cable setup; each active deck shows its achieved position rate. Mac USB tracking is awaiting device-level validation. See [USB tracking](usb-position.md).
