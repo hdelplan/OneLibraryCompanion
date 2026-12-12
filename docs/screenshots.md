@@ -76,9 +76,9 @@ Export text for a post, CSV for a spreadsheet or PDF for a printable list. To pl
 
 ![Menu showing screen resolution, extra-wide layout and the comparison strip preview](screenshots/menu.png)
 
-### Check Beat Jump before a set
+### Check Beat Jump status
 
-Open **MENU → Beat Jump** to check each deck. Here the CDJs are on the network but OLC is still waiting to identify their USB cables. Check [USB tracking](usb-position.md) and the [tested player and firmware combinations](compatibility.md) before relying on the SEARCH buttons for jumps.
+Open **MENU → Beat Jump** to check each deck. Here the CDJs are on the network but OLC is still waiting to identify their USB cables. On a standard installation, Enable is unavailable and SEARCH keeps its normal function. You can still use [USB tracking](usb-position.md).
 
 ![Beat Jump panel showing two connected decks waiting for USB cable identification](screenshots/beat-jump.png)
 

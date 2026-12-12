@@ -2,7 +2,9 @@
 
 > **0.6.0 preview** · These guides describe the upcoming release. [Check available downloads](https://github.com/hdelplan/OneLibraryCompanion/releases) before installing.
 
-**See both CDJs on one screen.** Line up the next mix, dig through your rekordbox playlists and leave the booth with a tracklist. OLC runs on a Mac or Raspberry Pi alongside your decks. You still cue, jog and play on the CDJs.
+**See both CDJs on one screen.** Follow the mix with more precise USB tracking on the original CDJ-2000nexus, browse your rekordbox playlists and save your tracklist as you play. The **Beat Jump** panel shows each deck’s status, but you can’t enable jumps from a standard 0.6.0 installation.
+
+OLC runs on a Mac or Raspberry Pi. You still cue, jog and play on the CDJs.
 
 [0.6.0 release notes](docs/release-notes.md) · [Set up your booth](docs/distribution.md) · [Tour every screen](docs/screenshots.md) · [Check your gear](docs/compatibility.md)
 
@@ -12,14 +14,11 @@
 
 **New in 0.6.0** · Smoother scrolling makes it easier to follow both waveforms. On the original **CDJ-2000nexus**, connect each deck to the computer by USB as well as Pro DJ Link for more precise tracking. The waveform follows small jog adjustments and loops even when the other deck is tempo master.
 
-**Beat Jump** lets you move forward or back with the SEARCH buttons. Hold SEARCH and turn the rotary selector to choose the jump length. In 4/4, a 32-beat jump moves you eight bars.
+USB tracking supports firmware **1.30 and 1.44**. It has been tested on Raspberry Pi and still needs physical player testing on Mac. [Set up USB tracking](docs/usb-position.md).
 
-| Feature | Tested on Raspberry Pi with CDJ-2000nexus |
-| --- | --- |
-| USB position tracking | Firmware 1.30 and 1.44 |
-| Beat Jump | Firmware 1.44 |
+## Beat Jump availability
 
-Both features still need testing with physical players on Mac. Rapid repeated jumps can trigger an emergency loop. [Check your setup before a set](docs/usb-position.md).
+The SEARCH buttons retain their normal function on a fresh installation. Beat Jump has been tested separately on a specially configured Raspberry Pi with firmware 1.44. The Mac and Pi downloads include the status panel, but the Enable button is unavailable.
 
 ## See the next change coming
 

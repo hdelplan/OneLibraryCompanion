@@ -2,7 +2,7 @@
 
 > **0.6.0 preview** · These guides describe the upcoming release. [Check available downloads](https://github.com/hdelplan/OneLibraryCompanion/releases) before installing.
 
-OLC 0.6.0 puts both decks, your rekordbox library and your set history on one screen. The main changes are smoother scrolling, more precise USB position tracking and Beat Jump for the original **CDJ-2000nexus**.
+OLC 0.6.0 puts both decks, your rekordbox library and your set history on one screen. The main changes are smoother scrolling and more precise USB position tracking on the original **CDJ-2000nexus**. The Beat Jump panel shows status only on a fresh install.
 
 ## Follow the jog wheel on either deck
 
@@ -10,11 +10,11 @@ Connect each player to the computer with a USB cable and keep Pro DJ Link connec
 
 [Set up USB tracking](usb-position.md) · [See the deck layouts](screenshots.md)
 
-## Move through a phrase with Beat Jump
+## Beat Jump availability
 
-On the tested **Raspberry Pi and CDJ-2000nexus 1.44** setup, tap SEARCH in either direction to jump. Hold SEARCH and turn the rotary selector to choose 1 to 32 beats. In 4/4, 16 beats moves you four bars and 32 beats moves you eight.
+**A fresh Mac or Raspberry Pi installation does not enable Beat Jump.** The SEARCH buttons keep their normal function. MENU → Beat Jump shows the status of each connected deck.
 
-**Try it in rehearsal first.** Rapid repeated jumps can trigger an emergency loop. When jumping backwards on a paused deck, the playhead can briefly pass the target before settling. Mac USB tracking and Beat Jump still need testing with physical players.
+Beat Jump was tested separately on a specially configured Raspberry Pi with CDJ-2000nexus firmware 1.44. Rapid repeated jumps can trigger an emergency loop in that setup. USB tracking works independently of Beat Jump and still needs testing with physical players on Mac.
 
 ## What else is included in 0.6.0?
 
