@@ -1,4 +1,4 @@
-# Follow the jog wheel on either deck
+# USB position tracking in OLC 0.6.0
 
 If the waveform on your cue deck moves in steps while you turn the jog wheel, USB tracking can help. It follows the playhead and loop boundaries on either deck, even when the other player is tempo master.
 

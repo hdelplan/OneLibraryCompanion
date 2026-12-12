@@ -1,6 +1,6 @@
 # Install and connect OLC
 
-> **0.6.0 documentation preview** · The [current downloads](https://github.com/hdelplan/OneLibraryCompanion/releases) are still 0.5.0. This branch previews the new guides and screenshots only.
+> **0.6.0 preview** · These guides describe the upcoming release. [Check available downloads](https://github.com/hdelplan/OneLibraryCompanion/releases) before installing.
 
 [Download OLC](https://github.com/hdelplan/OneLibraryCompanion/releases) for the computer you’ll connect to the CDJs. For a second screen, all you need is a browser on the same DJ network.
 

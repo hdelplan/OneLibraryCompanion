@@ -1,12 +1,25 @@
-# OneLibraryCompanion (OLC)
+# OneLibraryCompanion 0.6.0
 
-> **0.6.0 documentation preview** · The [current downloads](https://github.com/hdelplan/OneLibraryCompanion/releases) are still 0.5.0. This branch previews the new guides and screenshots only.
+> **0.6.0 preview** · These guides describe the upcoming release. [Check available downloads](https://github.com/hdelplan/OneLibraryCompanion/releases) before installing.
 
 **See both CDJs on one screen.** Line up the next mix, dig through your rekordbox playlists and leave the booth with a tracklist. OLC runs on a Mac or Raspberry Pi alongside your decks. You still cue, jog and play on the CDJs.
 
-[Download OLC](https://github.com/hdelplan/OneLibraryCompanion/releases) · [Set up your booth](docs/distribution.md) · [Tour every screen](docs/screenshots.md) · [Check your gear](docs/compatibility.md)
+[0.6.0 release notes](docs/release-notes.md) · [Set up your booth](docs/distribution.md) · [Tour every screen](docs/screenshots.md) · [Check your gear](docs/compatibility.md)
 
 ![Two stacked waveforms with beat grids, hot cues and an overview of each track](docs/screenshots/cdj-status.png)
+
+## Follow the jog wheel on either deck
+
+**New in 0.6.0** · Smoother scrolling makes it easier to follow both waveforms. On the original **CDJ-2000nexus**, connect each deck to the computer by USB as well as Pro DJ Link for more precise tracking. The waveform follows small jog adjustments and loops even when the other deck is tempo master.
+
+**Beat Jump** lets you move forward or back with the SEARCH buttons. Hold SEARCH and turn the rotary selector to choose the jump length. In 4/4, a 32-beat jump moves you eight bars.
+
+| Feature | Tested on Raspberry Pi with CDJ-2000nexus |
+| --- | --- |
+| USB position tracking | Firmware 1.30 and 1.44 |
+| Beat Jump | Firmware 1.44 |
+
+Both features still need testing with physical players on Mac. Rapid repeated jumps can trigger an emergency loop. [Check your setup before a set](docs/usb-position.md).
 
 ## See the next change coming
 
@@ -22,24 +35,19 @@ Open **BROWSE** and narrow a playlist by BPM, key, genre or My Tags. Green title
 
 ![Browse with playlists, filters, track keys, tempos and buttons for loading each deck](docs/screenshots/browse.png)
 
-## Bring one USB for both decks
+## Play from one USB drive on both decks
 
-Leave your rekordbox USB in a linked CDJ, or plug a OneLibrary drive into the Mac or Pi and [share it with both players](docs/local-usb.md). For older CDJs, OLC can prepare a WAV or AIFF copy of supported FLAC and ALAC tracks from a drive connected to the computer. Your originals stay on the drive unchanged.
+Leave your rekordbox USB in a linked CDJ, or plug a OneLibrary drive into the Mac or Pi and [share it with both players](docs/local-usb.md). For older CDJs, OLC can prepare a WAV or AIFF copy of supported FLAC and ALAC tracks from a drive connected to the computer. Your originals stay on the drive unchanged. You can share music without connecting USB tracking cables.
+
+## Recall your player settings
+
+Save your preferred jog mode, Auto Cue and tempo range in a [CDJ profile](docs/cdj-configurations.md). Apply it to a stopped CDJ-2000nexus and check the settings on the player before you start.
 
 ## Take your tracklist home
 
 **SET HISTORY** keeps a list of tracks played on the decks. Split the set at a DJ changeover, remove a soundcheck track and export the running order as text, CSV or PDF. You can also [open a past set as a playlist](docs/set-history.md).
 
 ![A saved set with venue, notes, track order and export options](docs/screenshots/set-history.png)
-
-## What’s in the 0.6.0 preview?
-
-This is an early look at USB tracking and Beat Jump, previously announced for **1.0 beta**. The 0.5.0 downloads don’t include either feature.
-
-- **USB tracking** follows jog movements and loops on either CDJ-2000nexus with firmware 1.30 or 1.44. Connect each deck by USB as well as Pro DJ Link.
-- **Beat Jump** lets you skip forward or back with the SEARCH buttons. It’s been tested on Raspberry Pi with CDJ-2000nexus firmware 1.44. Rapid jumps can trigger an emergency loop.
-
-Both features still need testing with physical players on Mac. Read the [preview notes](docs/release-notes.md) before trying them in a set.
 
 ## Set up your booth
 

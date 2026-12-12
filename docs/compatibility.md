@@ -6,7 +6,7 @@ OLC shows two decks over Pro DJ Link. For track loading, set the players to **1*
 | --- | --- |
 | Follow the mix | Two linked players and a Mac or Raspberry Pi on the same network. Waveforms, phrases and cues depend on the rekordbox export. |
 | Follow the jog wheel on either deck | CDJ-2000nexus firmware 1.30 or 1.44, with a USB cable per player alongside Pro DJ Link. |
-| Use Beat Jump | Tested on Raspberry Pi with CDJ-2000nexus firmware 1.44. Read the [preview notes](release-notes.md) before using it live. |
+| Use Beat Jump | Tested on Raspberry Pi with CDJ-2000nexus firmware 1.44. Read the [0.6.0 release notes](release-notes.md) before using it live. |
 | Share a drive from the computer | A OneLibrary export. Leave player number 4 free. On Mac, install Local USB Support. |
 
 USB tracking and Beat Jump still need physical player testing on Mac.
