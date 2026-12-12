@@ -2,7 +2,7 @@
 
 Browse your rekordbox libraries, follow two CDJs and keep a record of your sets.
 OLC runs on a Mac or Raspberry Pi and shares its interface with browsers on the
-same network. Playback, cueing and mixing stay on your CDJs.
+same network. Playback, cueing and mixing stay on your CDJs. The upcoming 0.6.0 release adds more precise USB tracking and a **Beat Jump** status panel. A fresh install leaves the SEARCH buttons working as usual.
 
 [Download OLC 0.5.0](https://github.com/hdelplan/OneLibraryCompanion/releases/tag/v0.5.0) ·
 [Installation](docs/distribution.md) · [Using OLC](docs/screenshots.md) ·
@@ -10,9 +10,9 @@ same network. Playback, cueing and mixing stay on your CDJs.
 
 ## Next release · OLC 0.6.0
 
-[See the 0.6.0 feature guide and screenshots](https://github.com/hdelplan/OneLibraryCompanion/tree/preview-0.6.0). The next release adds smoother scrolling, more precise USB position tracking and Beat Jump for the original CDJ-2000nexus.
+[See the 0.6.0 feature guide and screenshots](https://github.com/hdelplan/OneLibraryCompanion/tree/preview-0.6.0). The original CDJ-2000nexus can follow jog adjustments and loops over a USB cable on firmware 1.30 and 1.44.
 
-**The current 0.5.0 download supports USB music libraries.** It uses Pro DJ Link to follow the playhead. Tracking jog movements and loops through a USB cable and using SEARCH for Beat Jump both require 0.6.0.
+**The current 0.5.0 download supports USB music libraries.** It uses Pro DJ Link to follow the playhead. USB position tracking requires 0.6.0. The standard Mac and Pi packages cannot enable Beat Jump.
 
 ## Included in 0.5.0
 
